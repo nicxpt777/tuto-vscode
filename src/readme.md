@@ -1,0 +1,2 @@
+Sahura (que significa «El que está cerca de Ra») fue un faraón del Antiguo Egipto y el segundo gobernante de la Quinta Dinastía. Reinó durante unos 12 o 14 años a principios del siglo XXV a. C. entre 2487 a. C. y 2473 a. C., durante el período del Imperio Antiguo. Se considera que su reinado marca el punto álgido político y cultural de la Quinta Dinastía. Probablemente era el hijo de su predecesor Userkaf con la reina Neferhetepes II, y a su vez fue sucedido por su hijo Neferirkara Kakai.
+                    
